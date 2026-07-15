@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WorkOS — Corridor One X</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+
+    :root {
+      --surface-0: #f0efeb;
+      --surface-1: #f8f7f4;
+      --surface-2: #ffffff;
+      --text-primary: #0b0b0a;
+      --text-secondary: #52514e;
+      --text-muted: #898781;
+      --border: rgba(11,11,10,0.1);
+      --border-strong: rgba(11,11,10,0.18);
+      --accent: #2a78d6;
+      --accent-light: #2a78d618;
+      --accent-border: #2a78d644;
+    }
+
+    [data-theme="dark"] {
+      --surface-0: #0f0f0e;
+      --surface-1: #1a1a19;
+      --surface-2: #242423;
+      --text-primary: #f0eeea;
+      --text-secondary: #c3c2b7;
+      --text-muted: #898781;
+      --border: rgba(255,255,255,0.08);
+      --border-strong: rgba(255,255,255,0.15);
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
+
+    /* Focus */
+    *:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    /* Inputs */
+    input, select, textarea { font-family: inherit; box-sizing: border-box; }
+    input::placeholder, textarea::placeholder { color: var(--text-muted); }
+
+    /* Table defaults */
+    table { border-collapse: collapse; }
+    td, th { text-align: left; }
+
+    /* Nav scrollbar */
+    nav::-webkit-scrollbar { width: 3px; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
